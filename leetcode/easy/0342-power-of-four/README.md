@@ -49,14 +49,14 @@ Output: true
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms  
-**Memory:** 19.2 MB  
-**Submitted:** 2026-12-16T06:16:41.972Z  
+**Runtime:** 13 ms (beats 1.02%)  
+**Memory:** 19.2 MB (beats 56.57%)  
+**Submitted:** 2026-12-16T06:16:46.447Z  
 
 ```py
 class Solution:
     def isPowerOfFour(self, n: int) -> bool:
-        for i in range(n):
+        for i in range(100):
             a = 4**i
             if a == n:
                 return True
