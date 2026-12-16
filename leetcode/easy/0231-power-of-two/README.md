@@ -51,9 +51,9 @@ Output: false
 ## Solution
 
 **Language:** Python  
-**Runtime:** 10 ms (beats 1.32%)  
-**Memory:** 18.8 MB (beats 99.59%)  
-**Submitted:** 2026-12-16T06:05:12.445Z  
+**Runtime:** 11 ms (beats 1.32%)  
+**Memory:** 19 MB (beats 80.35%)  
+**Submitted:** 2026-12-16T06:15:50.618Z  
 
 ```py
 class Solution:
