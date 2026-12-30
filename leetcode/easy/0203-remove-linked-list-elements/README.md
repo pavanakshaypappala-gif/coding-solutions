@@ -44,8 +44,8 @@ Output: []
 
 **Language:** Python  
 **Runtime:** 2 ms (beats 76.49%)  
-**Memory:** 22.4 MB (beats 71.21%)  
-**Submitted:** 2026-12-30T04:59:48.535Z  
+**Memory:** 22.5 MB (beats 44.03%)  
+**Submitted:** 2026-12-30T05:12:54.767Z  
 
 ```py
 # Definition for singly-linked list.
@@ -56,12 +56,11 @@ Output: []
 class Solution:
     def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
         a = ListNode(0,head)
-        dum = a
-
-        while dum:
-            while dum.next and dum.next.val == val:
-                dum.next = dum.next.next
-            dum = dum.next
+        dummy = a
+        while dummy:
+            while dummy.next and dummy.next.val == val:
+                dummy.next = dummy.next.next
+            dummy = dummy.next
         return a.next
 
 
